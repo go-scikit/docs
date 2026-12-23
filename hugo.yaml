@@ -8,7 +8,7 @@
 baseURL: "https://go-scikit.github.io/docs/0.3/"
 title: "go-scikit"
 # themes/hextra is the tannevaled/hextra fork, pinned at a release tag
-# (v0.21.0): upstream Hextra plus opt-in features (partial menu items, combos,
+# (v0.26.0): upstream Hextra plus opt-in features (partial menu items, combos,
 # related-sites menu, page subtitle and history, darkreaderLock).
 theme: hextra
 
@@ -139,7 +139,6 @@ params:
     displayTags: true
 
   page:
-    width: normal
     # The front matter description as a subtitle under the title.
     displayDescription: true
     # "Created on ... by ... · Modified on ... by ..." at the foot of each page:
